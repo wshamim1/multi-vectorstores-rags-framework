@@ -1,0 +1,35 @@
+# Core dependencies
+python-dotenv>=1.0.0
+
+# LangChain core
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+langchain-text-splitters>=0.0.1
+
+# Embedding providers
+langchain-openai>=0.0.5  # For OpenAI embeddings
+langchain-ollama>=0.0.1  # For Ollama embeddings
+
+# PDF processing
+pypdf>=3.17.0
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0  # Optional but recommended for better PDF support
+
+# Vector stores
+langchain-chroma>=0.1.0  # ChromaDB (local)
+langchain-pinecone>=0.0.1  # Pinecone (cloud)
+pinecone-client>=3.0.0  # Pinecone SDK
+langchain-astradb>=1.0.0  # Astra DB (DataStax)
+
+# Streamlit UI
+streamlit>=1.28.0
+
+# Optional LLM providers (install as needed)
+langchain-anthropic>=0.1.0  # For Claude models
+langchain-google-genai>=1.0.0  # For Google Gemini models
+
+# Optional vector stores (install as needed)
+pymilvus>=2.3.0  # For Milvus
+langchain-elasticsearch>=0.1.0  # For Elasticsearch with LangChain
+elasticsearch>=8.11.0  # For Elasticsearch
+pymongo>=4.6.0  # For MongoDB Atlas
